@@ -12,6 +12,8 @@ int main() {
         torre++;
     }
     printf("\n");
+    printf("A torre moveu %d casas para a direita.\n", torre); // total de casas movidas
+    printf("\n");
 
     //movimentação do bispo 5 casas na diagonal superior direita
     printf("Movimentação do Bispo:\n");
@@ -22,6 +24,8 @@ int main() {
         bispo++;
     } while (bispo < 5);
     printf("\n");
+    printf("O bispo moveu %d casas na diagonal superior direita.\n", bispo); // total de casas movidas
+    printf("\n");
 
     //movimentação da rainha 8 casas para esquerda
     printf("Movimentação da Rainha:\n");
@@ -29,8 +33,24 @@ int main() {
         printf("Esquerda\n");
     }
     printf("\n");
+    printf("A rainha moveu %d casas para a esquerda.\n", rainha); // total de casas movidas
+    printf("\n");
 
-    printf ("fim do teste nível novato\n");
+    //movimentação do cavalo em "L" 2 casas para baixo e 1 para esquerda
+    printf("Movimentação do Cavalo:\n");
+    cavalo = 0;
+    while (cavalo < 1) {
+        for (int i = 0; i < 2; i++) { // criado uma variavel temporaria para o loop
+            printf("Baixo\n");
+        }
+        printf("Esquerda\n");
+        cavalo++;
+    }
+    printf("\n");
+    printf("O cavalo moveu em 'L' 2 casas para baixo e 1 para esquerda.\n"); // total de casas movidas
+    printf("\n");
+
+    printf("Fim do teste nível avançado.\n");
 
     return 0;
 }
